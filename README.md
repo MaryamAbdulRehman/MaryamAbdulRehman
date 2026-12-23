@@ -1,68 +1,76 @@
-<div align="center">
+Show Image
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1D4ED8&height=180&text=Maryam%20Abdul%20Rehman&fontSize=40&fontColor=F8FAFC&fontAlignY=42&desc=AI%20Engineer%20%C2%B7%20Machine%20Learning%20%C2%B7%20NLP&descSize=17&descAlignY=68" width="100%" />
+Typing intro
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1D4ED8?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maryam-abdul-rehman-1a6709302)
-[![Email](https://img.shields.io/badge/Email-1D4ED8?style=flat-square&logo=gmail&logoColor=white)](mailto:maryamabdulrehman303@gmail.com)
+LinkedIn Gmail GitHub Show Image
 
-</div>
+👩‍💻 $ cat about_me.py
 
-## Profile
+Show Image
 
-BS Software Engineering graduate (PMAS Arid Agriculture University, 2022–2026) based in Lahore, Pakistan. I build practical AI systems with LLMs and NLP, and research adversarial and responsible AI at NIFTAC.
+python
+class Lubna:
+    def __init__(self):
+        self.name        = "Lubna Basharat"
+        self.university  = "FAST NUCES Islamabad"
+        self.degree      = "BS Cybersecurity (2026)"
+        self.focus       = [
+            "Penetration Testing",
+            "Digital Forensics",
+            "AI/ML Security",
+            "DevSecOps",
+            "Vulnerability Assessment"
+        ]
+        self.building    = "Accenra — AI-Powered IAM Platform"
+        self.learning    = ["AWS Security", "Reverse Engineering"]
+        self.open_to     = "Cybersecurity / ML Engineering Roles"
 
-- **Focus:** LLMs, NLP, applied machine learning, responsible AI
-- **Currently learning:** LangChain agents, LLM evaluation, Docker for ML
-- **Open to:** full-time AI and ML roles
+    def fun_fact(self):
+        return "I debug at 2am and it somehow always works 🌙"
+<br clear="right"/>
+🛠️ $ ls ./arsenal
 
-## Selected Work
+🔐 Security & Hacking
 
-<table>
-<tr>
-<td width="50%" valign="top"><h3>Mind2Deck</h3>Final Year Project. Turns a topic into slides, images and video, cutting creation time by 70%.<br><br><sub>ASP.NET Core · C# · SQL Server · Azure Blob · Stable Diffusion</sub></td>
-<td width="50%" valign="top"><h3>RAG Document Q&amp;A</h3>Answers questions from PDFs using retrieval, with fallbacks to reduce hallucinations.<br><br><sub>LangChain · OpenAI API · FAISS · Streamlit</sub></td>
-</tr>
-<tr>
-<td valign="top"><h3>Bilingual Sentiment Analyzer</h3>English sentiment analysis with basic Urdu preprocessing support.<br><br><sub>Hugging Face · DistilBERT · scikit-learn · Streamlit</sub></td>
-<td valign="top"><h3>News Article Classifier</h3>Sorts news into Sports, Politics, Tech and Business.<br><br><sub>TF-IDF · Logistic Regression · NLTK · Streamlit</sub></td>
-</tr>
-</table>
+Show Image
+Show Image Show Image Show Image Show Image Show Image
 
-## Toolkit
+🤖 AI / ML
 
-| Area | Tools |
-|:--|:--|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=60A5FA) ![C#](https://img.shields.io/badge/C%23-1E293B?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-1E293B?style=flat-square&logo=mysql&logoColor=60A5FA) ![Dart](https://img.shields.io/badge/Dart-1E293B?style=flat-square&logo=dart&logoColor=60A5FA) |
-| **ML & NLP** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-1E293B?style=flat-square&logo=tensorflow&logoColor=60A5FA) ![Keras](https://img.shields.io/badge/Keras-1E293B?style=flat-square&logo=keras&logoColor=60A5FA) ![PyTorch](https://img.shields.io/badge/PyTorch-1E293B?style=flat-square&logo=pytorch&logoColor=60A5FA) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1E293B?style=flat-square&logo=scikitlearn&logoColor=60A5FA) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1E293B?style=flat-square&logo=huggingface&logoColor=60A5FA) ![spaCy](https://img.shields.io/badge/spaCy-1E293B?style=flat-square&logo=spacy&logoColor=60A5FA) ![NLTK](https://img.shields.io/badge/NLTK-1E293B?style=flat-square) |
-| **Generative AI** | ![LangChain](https://img.shields.io/badge/LangChain-1E293B?style=flat-square&logo=langchain&logoColor=60A5FA) ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-1E293B?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-1E293B?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-1E293B?style=flat-square) |
-| **Deployment** | ![Streamlit](https://img.shields.io/badge/Streamlit-1E293B?style=flat-square&logo=streamlit&logoColor=60A5FA) ![Flask](https://img.shields.io/badge/Flask-1E293B?style=flat-square&logo=flask&logoColor=60A5FA) ![FastAPI](https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=60A5FA) ![.NET](https://img.shields.io/badge/.NET-1E293B?style=flat-square&logo=dotnet&logoColor=60A5FA) ![Flutter](https://img.shields.io/badge/Flutter-1E293B?style=flat-square&logo=flutter&logoColor=60A5FA) ![Docker](https://img.shields.io/badge/Docker-1E293B?style=flat-square&logo=docker&logoColor=60A5FA) ![Git](https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=60A5FA) |
-| **Intelligence** | ![OSINT](https://img.shields.io/badge/OSINT-1E293B?style=flat-square) ![GEOINT](https://img.shields.io/badge/GEOINT-1E293B?style=flat-square) ![SOCMINT](https://img.shields.io/badge/SOCMINT-1E293B?style=flat-square) |
+Show Image
+Show Image Show Image
 
-## Experience
+🌐 Web & Backend
 
-**Research Analyst Intern, Adversarial Research & Responsible AI** at NIFTAC, Islamabad
-`Sep 2026 – Present`
-- Research and analysis of AI risks, vulnerabilities and potential misuse
+Show Image
 
-**Software Engineering Intern** at Devmind (Remote)
-`Jun 2026 – Aug 2026`
-- Flutter app development, REST API integration and UI bug fixes in an Agile team
+🗄️ Databases & DevSecOps
 
-**Flutter Developer Intern** at Askari Bank Limited
-`Jul 2024 – Sep 2024`
-- Contributed to a mobile app task in a banking environment
+Show Image
 
-## Certifications
+💻 Languages
 
-- Cybersecurity (NAVTTC)
-- Machine Learning with Python, Deep Learning with TensorFlow, NLP, and Python for Data Science (Simplilearn)
+Show Image
+Show Image Show Image
 
-## GitHub Activity
+🚀 $ ./featured_projects
+<table> <tr> <td width="50%" valign="top"> <h3>🔑 Accenra — AI IAM Platform</h3> <p>AI-driven Identity &amp; Access Management with NLP Admin Chatbot + Active Directory integration</p> <code>FastAPI</code> <code>React</code> <code>FreeIPA</code> <code>OAuth</code> <code>OpenID</code> </td> <td width="50%" valign="top"> <h3>🎬 <a href="https://github.com/lubna-1213/Filmiception">Filmiception</a></h3> <p>AI movie assistant — genre prediction, multilingual translation &amp; audio narration</p> <code>Python</code> <code>Flask</code> <code>PyQt5</code> <code>NLP</code> </td> </tr> <tr> <td valign="top"> <h3>🛡️ Vulnerability Assessment Tool</h3> <p>Automated scanner with CVSS risk scoring + auto-generated mitigation reports</p> <code>Python</code> <code>SBERT</code> <code>XGBoost</code> <code>CVSS</code> </td> <td valign="top"> <h3>🐦 TweetBot — Malicious Tweet Classifier</h3> <p>NLP pipeline to detect malicious tweets using TF-IDF + supervised ML</p> <code>Python</code> <code>Scikit-learn</code> <code>NLP</code> </td> </tr> <tr> <td valign="top"> <h3>📹 NUCES Video Triage Tool</h3> <p>Digital forensics tool — facial recognition &amp; metadata extraction</p> <code>Python</code> <code>OpenCV</code> <code>Tkinter</code> </td> <td valign="top"> <h3>💬 Secure Chat App</h3> <p>End-to-end encrypted chat using RSA + socket programming</p> <code>Python</code> <code>Cryptography</code> <code>Sockets</code> </td> </tr> <tr> <td valign="top"> <h3>🌐 Cyber Threat Intelligence Platform</h3> <p>OpenCTI + MISP integration via Docker using STIX/TAXII protocols</p> <code>Docker</code> <code>OpenCTI</code> <code>MISP</code> </td> <td valign="top"> <h3>🏠 Real Estate Management System</h3> <p>Full-stack real estate app with .NET and SQL backend</p> <code>.NET</code> <code>SQL</code> <code>C#</code> </td> </tr> </table>
+💼 $ history --experience
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MaryamAbdulRehman&show_icons=true&theme=transparent&hide_border=true&title_color=3B82F6&icon_color=3B82F6&text_color=94A3B8" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaryamAbdulRehman&layout=compact&theme=transparent&hide_border=true&title_color=3B82F6&icon_color=3B82F6&text_color=94A3B8" />
-  <br>
-  <img src="https://raw.githubusercontent.com/MaryamAbdulRehman/MaryamAbdulRehman/output/github-contribution-grid-snake-dark.svg" width="100%" alt="contribution snake" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1D4ED8&height=4&section=footer" width="100%" />
-</div>
+🔐 Information Security Intern — AKSA Solutions Development Services July 2025 – September 2025
+
+Hands-on security labs: exploits, protocols, defensive techniques
+Network security, vulnerability analysis & system protection
+Real-world enterprise security challenges
+📊 $ git log --stats
+
+Show Image Show Image
+Show Image
+Show Image
+Show Image
+
+Show Image
+
+"Security is not a product, it's a process." 🔐
+
+Made with ❤️ and lots of ☕ by Lubna
