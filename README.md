@@ -1,74 +1,44 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff41,100:0d1117&height=200&section=header&text=Maryam%20Abdul%20Rehman&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Machine%20Learning%20%7C%20NLP&descAlignY=58&descSize=16&descColor=00ff41" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=AI%20Engineer;Machine%20Learning%20%26%20NLP;LLMs%2C%20RAG%20%26%20Generative%20AI;Adversarial%20Research%20%26%20Responsible%20AI;Open%20to%20AI%20%2F%20ML%20Roles)](https://git.io/typing-svg)
-</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1D4ED8&height=180&text=Maryam%20Abdul%20Rehman&fontSize=40&fontColor=F8FAFC&fontAlignY=42&desc=AI%20Engineer%20%C2%B7%20Machine%20Learning%20%C2%B7%20NLP&descSize=17&descAlignY=68" width="100%" />
 
-## 👩‍💻 About Me
-
-```python
-class Maryam:
-    def __init__(self):
-        self.name       = "Maryam Abdul Rehman"
-        self.location   = "Lahore, Pakistan"
-        self.degree     = "BS Software Engineering (2022-2026)"
-        self.university = "PMAS Arid Agriculture University, Rawalpindi"
-        self.focus      = ["LLMs", "NLP", "Applied ML", "Responsible AI"]
-        self.learning   = ["LangChain Agents", "LLM Evaluation", "Docker for ML"]
-        self.open_to    = "Full-time AI / ML Roles"
-```
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### 💻 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-### 🤖 Machine Learning & NLP
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FF9D00?style=for-the-badge&logo=huggingface&logoColor=white)
-![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white)
-![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=for-the-badge&logoColor=white)
-
-### ✨ Generative AI
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-6E40C9?style=for-the-badge&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logoColor=white)
-
-### 🚀 Deployment & Tools
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### 🔎 Intelligence & Analysis
-![OSINT](https://img.shields.io/badge/OSINT-2F4F4F?style=for-the-badge&logoColor=white)
-![GEOINT](https://img.shields.io/badge/GEOINT-2F4F4F?style=for-the-badge&logoColor=white)
-![SOCMINT](https://img.shields.io/badge/SOCMINT-2F4F4F?style=for-the-badge&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1D4ED8?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maryam-abdul-rehman-1a6709302)
+[![Email](https://img.shields.io/badge/Email-1D4ED8?style=flat-square&logo=gmail&logoColor=white)](mailto:maryamabdulrehman303@gmail.com)
 
 </div>
 
-## 🚀 Featured Projects
+## Profile
 
-| Project | Description | Stack |
-|---|---|---|
-| 🎞️ **Mind2Deck** (Final Year Project) | AI presentation generator that turns a topic into slides, images and video, cutting creation time by 70% | ASP.NET Core, C#, SQL Server, Azure Blob, Stable Diffusion |
-| 📄 **RAG Document Q&A Chatbot** | Answers questions from PDFs using retrieval, with fallbacks to reduce hallucinations | LangChain, OpenAI API, FAISS, Streamlit |
-| 💬 **Bilingual Sentiment Analyzer** | English sentiment analysis with basic Urdu preprocessing support | Hugging Face, DistilBERT, scikit-learn, Streamlit |
-| 📰 **News Article Classifier** | Sorts news into Sports, Politics, Tech and Business | TF-IDF, Logistic Regression, NLTK, Streamlit |
+BS Software Engineering graduate (PMAS Arid Agriculture University, 2022–2026) based in Lahore, Pakistan. I build practical AI systems with LLMs and NLP, and research adversarial and responsible AI at NIFTAC.
 
-## 💼 Experience
+- **Focus:** LLMs, NLP, applied machine learning, responsible AI
+- **Currently learning:** LangChain agents, LLM evaluation, Docker for ML
+- **Open to:** full-time AI and ML roles
+
+## Selected Work
+
+<table>
+<tr>
+<td width="50%" valign="top"><h3>Mind2Deck</h3>Final Year Project. Turns a topic into slides, images and video, cutting creation time by 70%.<br><br><sub>ASP.NET Core · C# · SQL Server · Azure Blob · Stable Diffusion</sub></td>
+<td width="50%" valign="top"><h3>RAG Document Q&amp;A</h3>Answers questions from PDFs using retrieval, with fallbacks to reduce hallucinations.<br><br><sub>LangChain · OpenAI API · FAISS · Streamlit</sub></td>
+</tr>
+<tr>
+<td valign="top"><h3>Bilingual Sentiment Analyzer</h3>English sentiment analysis with basic Urdu preprocessing support.<br><br><sub>Hugging Face · DistilBERT · scikit-learn · Streamlit</sub></td>
+<td valign="top"><h3>News Article Classifier</h3>Sorts news into Sports, Politics, Tech and Business.<br><br><sub>TF-IDF · Logistic Regression · NLTK · Streamlit</sub></td>
+</tr>
+</table>
+
+## Toolkit
+
+| Area | Tools |
+|:--|:--|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=60A5FA) ![C#](https://img.shields.io/badge/C%23-1E293B?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-1E293B?style=flat-square&logo=mysql&logoColor=60A5FA) ![Dart](https://img.shields.io/badge/Dart-1E293B?style=flat-square&logo=dart&logoColor=60A5FA) |
+| **ML & NLP** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-1E293B?style=flat-square&logo=tensorflow&logoColor=60A5FA) ![Keras](https://img.shields.io/badge/Keras-1E293B?style=flat-square&logo=keras&logoColor=60A5FA) ![PyTorch](https://img.shields.io/badge/PyTorch-1E293B?style=flat-square&logo=pytorch&logoColor=60A5FA) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1E293B?style=flat-square&logo=scikitlearn&logoColor=60A5FA) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1E293B?style=flat-square&logo=huggingface&logoColor=60A5FA) ![spaCy](https://img.shields.io/badge/spaCy-1E293B?style=flat-square&logo=spacy&logoColor=60A5FA) ![NLTK](https://img.shields.io/badge/NLTK-1E293B?style=flat-square) |
+| **Generative AI** | ![LangChain](https://img.shields.io/badge/LangChain-1E293B?style=flat-square&logo=langchain&logoColor=60A5FA) ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-1E293B?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-1E293B?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-1E293B?style=flat-square) |
+| **Deployment** | ![Streamlit](https://img.shields.io/badge/Streamlit-1E293B?style=flat-square&logo=streamlit&logoColor=60A5FA) ![Flask](https://img.shields.io/badge/Flask-1E293B?style=flat-square&logo=flask&logoColor=60A5FA) ![FastAPI](https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=60A5FA) ![.NET](https://img.shields.io/badge/.NET-1E293B?style=flat-square&logo=dotnet&logoColor=60A5FA) ![Flutter](https://img.shields.io/badge/Flutter-1E293B?style=flat-square&logo=flutter&logoColor=60A5FA) ![Docker](https://img.shields.io/badge/Docker-1E293B?style=flat-square&logo=docker&logoColor=60A5FA) ![Git](https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=60A5FA) |
+| **Intelligence** | ![OSINT](https://img.shields.io/badge/OSINT-1E293B?style=flat-square) ![GEOINT](https://img.shields.io/badge/GEOINT-1E293B?style=flat-square) ![SOCMINT](https://img.shields.io/badge/SOCMINT-1E293B?style=flat-square) |
+
+## Experience
 
 **Research Analyst Intern, Adversarial Research & Responsible AI** at NIFTAC, Islamabad
 `Sep 2026 – Present`
@@ -82,32 +52,17 @@ class Maryam:
 `Jul 2024 – Sep 2024`
 - Contributed to a mobile app task in a banking environment
 
-## 📜 Certifications
+## Certifications
 
 - Cybersecurity (NAVTTC)
 - Machine Learning with Python, Deep Learning with TensorFlow, NLP, and Python for Data Science (Simplilearn)
 
-## 📊 GitHub Stats
+## GitHub Activity
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MaryamAbdulRehman&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaryamAbdulRehman&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117"/>
-  <img src="https://streak-stats.demolab.com/?user=MaryamAbdulRehman&theme=dark&hide_border=true&background=0d1117&stroke=00ff41&ring=00ff41" />
-</div>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/MaryamAbdulRehman/MaryamAbdulRehman/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" />
-</div>
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maryam-abdul-rehman-1a6709302)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maryamabdulrehman303@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MaryamAbdulRehman)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff41,100:0d1117&height=100&section=footer" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MaryamAbdulRehman&show_icons=true&theme=transparent&hide_border=true&title_color=3B82F6&icon_color=3B82F6&text_color=94A3B8" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaryamAbdulRehman&layout=compact&theme=transparent&hide_border=true&title_color=3B82F6&icon_color=3B82F6&text_color=94A3B8" />
+  <br>
+  <img src="https://raw.githubusercontent.com/MaryamAbdulRehman/MaryamAbdulRehman/output/github-contribution-grid-snake-dark.svg" width="100%" alt="contribution snake" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1D4ED8&height=4&section=footer" width="100%" />
 </div>
